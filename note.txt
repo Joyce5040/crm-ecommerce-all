@@ -1,0 +1,4 @@
+三终端，一键启动指令
+pnpm dev:pc
+pnpm dev:pad
+pnpm dev:h5

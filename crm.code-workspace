@@ -1,0 +1,8 @@
+{
+  "folders": [
+    { "path": "." },
+    { "path": "packages/web-pc-admin" },
+    { "path": "packages/pad-merchant" },
+    { "path": "packages/h5-consumer" }
+  ]
+}

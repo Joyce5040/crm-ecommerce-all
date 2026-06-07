@@ -1,0 +1,15 @@
+{
+  "name": "crm-all",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:pc": "pnpm -C packages/web-pc-admin dev",
+    "dev:pad": "pnpm -C packages/pad-merchant dev",
+    "dev:h5": "pnpm -C packages/h5-consumer dev",
+    "build:pc": "pnpm -C packages/web-pc-admin build",
+    "build:pad": "pnpm -C packages/pad-merchant build",
+    "build:h5": "pnpm -C packages/h5-consumer build"
+  }
+}
